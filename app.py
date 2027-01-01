@@ -77,7 +77,7 @@ def create_app(test_config=None):
     def index():
         return jsonify(
             {
-                "ad": "D&D Buyu Katalogu API",
+                "ad": "D&D Büyü Kataloğu API",
                 "aciklama": "D&D buyulerini listelemek, aramak ve yonetmek icin REST API.",
                 "endpointler": [
                     "GET /",
