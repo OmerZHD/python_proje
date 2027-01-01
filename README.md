@@ -47,6 +47,4 @@ anahtarıyla döner.
 
 ## GitHub
 
-Proje deposu: [https://github.com/KULLANICI_ADI/python_proje](https://github.com/KULLANICI_ADI/python_proje)
-
-Bu adresi GitHub kullanıcı adınız ve depo adınızla güncelleyin.
+Proje deposu: [https://github.com/OmerZHD/python_proje](https://github.com/OmerZHD/python_proje)
